@@ -1,0 +1,8 @@
+{
+  "source": "openclaw",
+  "agent": "hikari",
+  "subject": {"id": 42, "title": "纸月列车", "mediaType": "anime"},
+  "subjects": [
+    {"id": 42, "title": "纸月列车", "mediaType": "anime"}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "ok": true,
+  "source": "openclaw",
+  "agent": "hikari",
+  "user": "demo",
+  "permissions": ["media:read"],
+  "endpoints": {"media": "/api/agent/media"}
+}
